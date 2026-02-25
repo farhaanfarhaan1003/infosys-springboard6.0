@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Talent -ChennaiHire</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar dashboard-nav">
+        <div class="container">
+            <a href="index.html" class="logo">Chennai<span>Hire</span></a>
+            <div class="nav-links">
+                <a href="recruiter-dashboard.html">Dashboard</a>
+                <a href="find-talent.html" class="active">Find Talent</a>
+                <a href="post-job.html" class="btn-primary">Post Job</a>
+            </div>
+            <div class="user-menu">
+                <span class="user-name">Hi, Recruiter</span>
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Find Talent -->
+    <main class="browse-page">
+        <div class="container">
+            <div class="browse-layout">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <div class="filter-card">
+                        <h3>Filter Talent</h3>
+                        
+                        <div class="filter-group">
+                            <label>Skills</label>
+                            <input type="text" placeholder="e.g. Python, React">
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Max Hourly Rate ($)</label>
+                            <input type="number" placeholder="e.g. 100">
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Experience Level</label>
+                            <select>
+                                <option>Any</option>
+                                <option>Junior (0-2 years)</option>
+                                <option>Mid (3-5 years)</option>
+                                <option>Senior (5+ years)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Availability</label>
+                            <select>
+                                <option>Any</option>
+                                <option>Full Time</option>
+                                <option>Part Time</option>
+                                <option>Contract</option>
+                            </select>
+                        </div>
+                        
+                        <button class="btn-primary btn-full">Find Talent</button>
+                        <button class="btn-text btn-full">Clear All</button>
+                    </div>
+                </aside>
+
+                <!-- Talent List -->
+                <div class="jobs-content">
+                    <h2>Discover Freelancers</h2>
+                    
+                    <div class="talent-grid">
+                        <div class="talent-card">
+                            <div class="talent-header">
+                                <div class="talent-avatar">SJ</div>
+                                <div class="talent-info">
+                                    <h3>Sarah Jenkins</h3>
+                                    <p>Frontend Developer</p>
+                                </div>
+                                <span class="talent-rate">$60/hr</span>
+                            </div>
+                            <p class="talent-bio">Passionate about pixel-perfect design and creating intuitive user experiences.</p>
+                            <div class="talent-skills">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Tailwind</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="talent-actions">
+                                <a href="#" class="btn-outline btn-small">View Profile</a>
+                                <a href="#" class="btn-primary btn-small"><i class="fas fa-comment"></i> Message</a>
+                            </div>
+                        </div>
+
+                        <div class="talent-card">
+                            <div class="talent-header">
+                                <div class="talent-avatar">MR</div>
+                                <div class="talent-info">
+                                    <h3>Mike Ross</h3>
+                                    <p>Backend Developer</p>
+                                </div>
+                                <span class="talent-rate">$80/hr</span>
+                            </div>
+                            <p class="talent-bio">Building scalable systems for 10 years. Expert in Java and Spring ecosystem.</p>
+                            <div class="talent-skills">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                            <div class="talent-actions">
+                                <a href="#" class="btn-outline btn-small">View Profile</a>
+                                <a href="#" class="btn-primary btn-small"><i class="fas fa-comment"></i> Message</a>
+                            </div>
+                        </div>
+
+                        <div class="talent-card">
+                            <div class="talent-header">
+                                <div class="talent-avatar">JP</div>
+                                <div class="talent-info">
+                                    <h3>Jessica Pearson</h3>
+                                    <p>Product Manager</p>
+                                </div>
+                                <span class="talent-rate">$100/hr</span>
+                            </div>
+                            <p class="talent-bio">Leading teams to success with 8+ years in product management.</p>
+                            <div class="talent-skills">
+                                <span class="tag">Agile</span>
+                                <span class="tag">Strategy</span>
+                                <span class="tag">Analytics</span>
+                            </div>
+                            <div class="talent-actions">
+                                <a href="#" class="btn-outline btn-small">View Profile</a>
+                                <a href="#" class="btn-primary btn-small"><i class="fas fa-comment"></i> Message</a>
+                            </div>
+                        </div>
+
+                        <div class="talent-card">
+                            <div class="talent-header">
+                                <div class="talent-avatar">DK</div>
+                                <div class="talent-info">
+                                    <h3>David Kim</h3>
+                                    <p>Mobile Developer</p>
+                                </div>
+                                <span class="talent-rate">$70/hr</span>
+                            </div>
+                            <p class="talent-bio">Cross-platform mobile expert specializing in React Native and iOS development.</p>
+                            <div class="talent-skills">
+                                <span class="tag">React Native</span>
+                                <span class="tag">iOS</span>
+                                <span class="tag">Swift</span>
+                            </div>
+                            <div class="talent-actions">
+                                <a href="#" class="btn-outline btn-small">View Profile</a>
+                                <a href="#" class="btn-primary btn-small"><i class="fas fa-comment"></i> Message</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ChennaiHire. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

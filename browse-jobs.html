@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Jobs - ChennaiHire</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar dashboard-nav">
+        <div class="container">
+            <a href="index.html" class="logo">Chennai<span>Hire</span></a>
+            <div class="nav-links">
+                <a href="freelancer-dashboard.html">Dashboard</a>
+                <a href="browse-jobs.html" class="active">Browse Jobs</a>
+                <a href="profile.html">Profile</a>
+            </div>
+            <div class="user-menu">
+                <span class="user-name">Hi, Alex</span>
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Browse Jobs -->
+    <main class="browse-page">
+        <div class="container">
+            <div class="browse-layout">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <div class="filter-card">
+                        <h3>Filters</h3>
+                        
+                        <div class="filter-group">
+                            <label>Keyword</label>
+                            <input type="text" placeholder="Job title, skills...">
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Job Type</label>
+                            <select>
+                                <option>Any Type</option>
+                                <option>Full Time</option>
+                                <option>Part Time</option>
+                                <option>Contract</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Experience</label>
+                            <select>
+                                <option>Any Level</option>
+                                <option>Junior</option>
+                                <option>Mid</option>
+                                <option>Senior</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label>Min Hourly Rate ($)</label>
+                            <input type="number" placeholder="e.g. 20">
+                        </div>
+                        
+                        <button class="btn-primary btn-full">Apply Filters</button>
+                    </div>
+                </aside>
+
+                <!-- Jobs List -->
+                <div class="jobs-content">
+                    <h2>Browse Jobs</h2>
+                    
+                    <div class="jobs-list">
+                        <div class="job-card">
+                            <div class="job-header">
+                                <h3>Senior React Developer</h3>
+                                <span class="job-salary">$75/hr</span>
+                            </div>
+                            <p class="job-meta">TechFlow • Remote</p>
+                            <div class="job-tags">
+                                <span class="tag">Full Time</span>
+                                <span class="tag">Senior</span>
+                                <span class="tag skill">React</span>
+                                <span class="tag skill">Node.js</span>
+                            </div>
+                            <p class="job-desc">Looking for an expert in React ecosystem to lead our frontend team.</p>
+                            <a href="#" class="btn-link">View Details →</a>
+                        </div>
+
+                        <div class="job-card">
+                            <div class="job-header">
+                                <h3>UI/UX Designer</h3>
+                                <span class="job-salary">$50/hr</span>
+                            </div>
+                            <p class="job-meta">CreativeStudio • New York</p>
+                            <div class="job-tags">
+                                <span class="tag">Contract</span>
+                                <span class="tag">Mid</span>
+                                <span class="tag skill">Figma</span>
+                                <span class="tag skill">Adobe XD</span>
+                            </div>
+                            <p class="job-desc">Design mobile-first interfaces for our new product line.</p>
+                            <a href="#" class="btn-link">View Details →</a>
+                        </div>
+
+                        <div class="job-card">
+                            <div class="job-header">
+                                <h3>Python Backend Engineer</h3>
+                                <span class="job-salary">$40/hr</span>
+                            </div>
+                            <p class="job-meta">DataSystems • Remote</p>
+                            <div class="job-tags">
+                                <span class="tag">Part Time</span>
+                                <span class="tag">Junior</span>
+                                <span class="tag skill">Python</span>
+                                <span class="tag skill">Django</span>
+                            </div>
+                            <p class="job-desc">Maintain API endpoints and database optimization.</p>
+                            <a href="#" class="btn-link">View Details →</a>
+                        </div>
+
+                        <div class="job-card">
+                            <div class="job-header">
+                                <h3>DevOps Specialist</h3>
+                                <span class="job-salary">$90/hr</span>
+                            </div>
+                            <p class="job-meta">CloudScale • London</p>
+                            <div class="job-tags">
+                                <span class="tag">Full Time</span>
+                                <span class="tag">Senior</span>
+                                <span class="tag skill">AWS</span>
+                                <span class="tag skill">Docker</span>
+                            </div>
+                            <p class="job-desc">Manage CI/CD pipelines and cloud infrastructure.</p>
+                            <a href="#" class="btn-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ChennaiHire. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

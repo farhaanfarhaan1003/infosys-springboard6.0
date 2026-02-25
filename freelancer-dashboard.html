@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelancer Dashboard - ChennaiHire</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar dashboard-nav">
+        <div class="container">
+            <a href="index.html" class="logo">Chennai<span>Hire</span></a>
+            <div class="nav-links">
+                <a href="freelancer-dashboard.html" class="active">Dashboard</a>
+                <a href="browse-jobs.html">Browse Jobs</a>
+                <a href="profile.html">Profile</a>
+            </div>
+            <div class="user-menu">
+                <span class="user-name">Hi, Naveen</span>
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Freelancer Dashboard</h1>
+                <a href="browse-jobs.html" class="btn-primary"><i class="fas fa-plus"></i> Find Work</a>
+            </div>
+            
+            <!-- Stats -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Applied Jobs</p>
+                        <p class="stat-value">7</p>
+                    </div>
+                    <div class="stat-icon blue"><i class="fas fa-briefcase"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Interviews</p>
+                        <p class="stat-value">2</p>
+                    </div>
+                    <div class="stat-icon yellow"><i class="fas fa-microphone"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Profile Views</p>
+                        <p class="stat-value">45</p>
+                    </div>
+                    <div class="stat-icon purple"><i class="fas fa-eye"></i></div>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Applications Table -->
+                <div class="dashboard-card large">
+                    <div class="card-header">
+                        <h3>Your Applications</h3>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Job Title</th>
+                                    <th>Company</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Senior Vue.js Dev</strong></td>
+                                    <td>TechFlow</td>
+                                    <td>13/2/2026</td>
+                                    <td><span class="badge yellow">Applied</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>React Dev</strong></td>
+                                    <td>CreativeStudio</td>
+                                    <td>12/2/2026</td>
+                                    <td><span class="badge red">Rejected</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Full Stack Eng</strong></td>
+                                    <td>StartupXYZ</td>
+                                    <td>10/2/2026</td>
+                                    <td><span class="badge green">Accepted</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Python Developer</strong></td>
+                                    <td>DataSystems</td>
+                                    <td>08/2/2026</td>
+                                    <td><span class="badge yellow">Applied</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Recommended Jobs -->
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3>Recommended for You</h3>
+                    </div>
+                    <div class="job-list">
+                        <div class="job-item">
+                            <div class="job-info">
+                                <h4>Senior React Dev</h4>
+                                <p>TechFlow • Remote</p>
+                            </div>
+                            <span class="job-rate">$75/hr</span>
+                        </div>
+                        <div class="job-item">
+                            <div class="job-info">
+                                <h4>UI/UX Designer</h4>
+                                <p>CreativeStudio • NY</p>
+                            </div>
+                            <span class="job-rate">$50/hr</span>
+                        </div>
+                        <div class="job-item">
+                            <div class="job-info">
+                                <h4>Backend Engineer</h4>
+                                <p>DataSystems • Remote</p>
+                            </div>
+                            <span class="job-rate">$60/hr</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ChennaiHire. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

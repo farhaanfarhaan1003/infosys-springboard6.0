@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruiter Dashboard - ChennaiHire</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar dashboard-nav">
+        <div class="container">
+            <a href="index.html" class="logo">Chennai<span>Hire</span></a>
+            <div class="nav-links">
+                <a href="recruiter-dashboard.html" class="active">Dashboard</a>
+                <a href="find-talent.html">Find Talent</a>
+                <a href="post-job.html" class="btn-primary">Post Job</a>
+            </div>
+            <div class="user-menu">
+                <span class="user-name">Hi, Recruiter</span>
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Recruiter Dashboard</h1>
+                <a href="post-job.html" class="btn-primary"><i class="fas fa-plus"></i> Post New Job</a>
+            </div>
+            
+            <!-- Stats -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Active Jobs</p>
+                        <p class="stat-value">10</p>
+                    </div>
+                    <div class="stat-icon blue"><i class="fas fa-briefcase"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">New Applications</p>
+                        <p class="stat-value">4</p>
+                    </div>
+                    <div class="stat-icon green"><i class="fas fa-user-plus"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p class="stat-label">Messages</p>
+                        <p class="stat-value">-</p>
+                    </div>
+                    <div class="stat-icon purple"><i class="fas fa-comments"></i></div>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Applications Table -->
+                <div class="dashboard-card large">
+                    <div class="card-header">
+                        <h3>Recent Applications</h3>
+                        <a href="applications.html" class="view-all">View All</a>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Applicant</th>
+                                    <th>Job Role</th>
+                                    <th>Applied</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Sarah J.</strong></td>
+                                    <td>Senior React Dev</td>
+                                    <td>20/2/2026</td>
+                                    <td><span class="badge yellow">Pending</span></td>
+                                    <td class="actions">
+                                        <button class="btn-icon green"><i class="fas fa-check"></i></button>
+                                        <button class="btn-icon red"><i class="fas fa-times"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>John D.</strong></td>
+                                    <td>UI/UX Designer</td>
+                                    <td>21/2/2026</td>
+                                    <td><span class="badge green">Accepted</span></td>
+                                    <td class="actions">
+                                        <button class="btn-icon" disabled><i class="fas fa-check"></i></button>
+                                        <button class="btn-icon" disabled><i class="fas fa-times"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Emily R.</strong></td>
+                                    <td>Python Backend</td>
+                                    <td>22/2/2026</td>
+                                    <td><span class="badge red">Rejected</span></td>
+                                    <td class="actions">
+                                        <button class="btn-icon" disabled><i class="fas fa-check"></i></button>
+                                        <button class="btn-icon" disabled><i class="fas fa-times"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Michael T.</strong></td>
+                                    <td>DevOps Specialist</td>
+                                    <td>23/2/2026</td>
+                                    <td><span class="badge yellow">Pending</span></td>
+                                    <td class="actions">
+                                        <button class="btn-icon green"><i class="fas fa-check"></i></button>
+                                        <button class="btn-icon red"><i class="fas fa-times"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Recent Jobs -->
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3>Your Recent Jobs</h3>
+                    </div>
+                    <div class="job-list">
+                        <div class="job-item">
+                            <div class="job-info">
+                                <h4>Senior React Dev</h4>
+                                <p>Posted 14/2/2026</p>
+                            </div>
+                            <a href="#" class="view-link">View</a>
+                        </div>
+                        <div class="job-item">
+                            <div class="job-info">
+                                <h4>UI/UX Designer</h4>
+                                <p>Posted 14/2/2026</p>
+                            </div>
+                            <a href="#" class="view-link">View</a>
+                        </div>
+                        <div class="job-item">
+                            <div class="job-info">
+                                <h4>Backend Engineer</h4>
+                                <p>Posted 13/2/2026</p>
+                            </div>
+                            <a href="#" class="view-link">View</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ChennaiHire. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

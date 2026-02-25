@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post a Job - ChennaiHire</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar dashboard-nav">
+        <div class="container">
+            <a href="index.html" class="logo">Chennai<span>Hire</span></a>
+            <div class="nav-links">
+                <a href="recruiter-dashboard.html">Dashboard</a>
+                <a href="find-talent.html">Find Talent</a>
+                <a href="post-job.html" class="btn-primary active">Post Job</a>
+            </div>
+            <div class="user-menu">
+                <span class="user-name">Hi, Recruiter</span>
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Post Job Form -->
+    <main class="auth-page">
+        <div class="container">
+            <div class="auth-card form-card">
+                <div class="auth-header">
+                    <h2>Post a New Job</h2>
+                    <p class="auth-subtitle">Find the perfect talent for your team</p>
+                </div>
+                
+                <form class="auth-form" action="recruiter-dashboard.html" method="GET">
+                    <div class="form-group">
+                        <label for="title">Job Title</label>
+                        <input type="text" id="title" name="title" placeholder="e.g. Senior React Developer" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="jobType">Job Type</label>
+                            <select id="jobType" name="jobType" required>
+                                <option value="">Select type</option>
+                                <option>Full Time</option>
+                                <option>Part Time</option>
+                                <option>Contract</option>
+                                <option>Freelance</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="experience">Experience Level</label>
+                            <select id="experience" name="experience" required>
+                                <option value="">Select level</option>
+                                <option>Junior</option>
+                                <option>Mid</option>
+                                <option>Senior</option>
+                                <option>Lead</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="rate">Hourly Rate ($)</label>
+                            <input type="number" id="rate" name="rate" placeholder="e.g. 60" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" name="location" placeholder="e.g. Remote, New York" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Job Description</label>
+                        <textarea id="description" name="description" rows="5" placeholder="Job responsibilities, requirements, benefits..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="skills">Required Skills (comma separated)</label>
+                        <input type="text" id="skills" name="skills" placeholder="React, Node.js, TypeScript, etc." required>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary btn-full btn-large">Post Job</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ChennaiHire. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

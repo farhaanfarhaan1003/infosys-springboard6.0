@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - ChennaiHire</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar dashboard-nav">
+        <div class="container">
+            <a href="index.html" class="logo">Chennai<span>Hire</span></a>
+            <div class="nav-links">
+                <a href="freelancer-dashboard.html">Dashboard</a>
+                <a href="browse-jobs.html">Browse Jobs</a>
+                <a href="profile.html" class="active">Profile</a>
+            </div>
+            <div class="user-menu">
+                <span class="user-name">Hi, Alex</span>
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile -->
+    <main class="dashboard">
+        <div class="container">
+            <div class="profile-card">
+                <h2>Edit Profile</h2>
+                
+                <div class="profile-layout">
+                    <!-- Left Column -->
+                    <div class="profile-sidebar">
+                        <div class="avatar-upload">
+                            <div class="avatar-preview">
+                                <span>AM</span>
+                            </div>
+                            <button type="button" class="btn-text">Change Photo</button>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Hourly Rate ($)</label>
+                            <input type="number" value="0.00" step="0.01">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Years of Experience</label>
+                            <input type="number" placeholder="e.g. 5">
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column -->
+                    <div class="profile-main">
+                        <div class="form-group">
+                            <label>Professional Bio</label>
+                            <textarea rows="4" placeholder="Tell clients about yourself, your experience, and what you can offer..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Education</label>
+                            <input type="text" placeholder="University / Degree">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Skills</label>
+                                <input type="text" placeholder="Python, React, AWS (comma separated)">
+                            </div>
+                            <div class="form-group">
+                                <label>Tech Stack</label>
+                                <input type="text" placeholder="Django, Docker (comma separated)">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Portfolio URL</label>
+                                <input type="url" placeholder="https://myportfolio.com">
+                            </div>
+                            <div class="form-group">
+                                <label>LinkedIn URL</label>
+                                <input type="url" placeholder="https://linkedin.com/in/me">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>GitHub URL</label>
+                            <input type="url" placeholder="https://github.com/username">
+                        </div>
+                        
+                        <button type="submit" class="btn-primary btn-large">Save Changes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ChennaiHire. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
